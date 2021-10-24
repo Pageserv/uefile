@@ -60,6 +60,7 @@
   UefiLessonsPkg/HotKeyDriver/HotKeyDriver.inf
   UefiLessonsPkg/ShowHII/ShowHII.inf
   UefiLessonsPkg/HIIStringsC/HIIStringsC.inf
+  UefiLessonsPkg/HIIStringsUNI/HIIStringsUNI.inf
 
 [PcdsFixedAtBuild]
   gUefiLessonsPkgTokenSpaceGuid.PcdMyVar32_2|44
