@@ -68,6 +68,7 @@
   UefiLessonsPkg/HIIStringsC/HIIStringsC.inf
   UefiLessonsPkg/HIIStringsUNI/HIIStringsUNI.inf
   UefiLessonsPkg/HIIStringsUNIRC/HIIStringsUNIRC.inf
+  UefiLessonsPkg/HIIStringsMan/HIIStringsMan.inf
 
 [PcdsFixedAtBuild]
   gUefiLessonsPkgTokenSpaceGuid.PcdMyVar32_2|44
