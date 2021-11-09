@@ -71,6 +71,7 @@
   UefiLessonsPkg/HIIStringsMan/HIIStringsMan.inf
   UefiLessonsPkg/HIIAddRussianFont/HIIAddRussianFont.inf
   UefiLessonsPkg/HIIAddLocalization/HIIAddLocalization.inf
+  UefiLessonsPkg/AddNewLanguage/AddNewLanguage.inf
 
 [PcdsFixedAtBuild]
   gUefiLessonsPkgTokenSpaceGuid.PcdMyVar32_2|44
