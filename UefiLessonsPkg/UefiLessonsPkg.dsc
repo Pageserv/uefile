@@ -73,6 +73,7 @@
   UefiLessonsPkg/HIIAddLocalization/HIIAddLocalization.inf
   UefiLessonsPkg/AddNewLanguage/AddNewLanguage.inf
   UefiLessonsPkg/HIISimpleForm/HIISimpleForm.inf
+  UefiLessonsPkg/HIIStaticForm/HIIStaticForm.inf
 
 [PcdsFixedAtBuild]
   gUefiLessonsPkgTokenSpaceGuid.PcdMyVar32_2|44
