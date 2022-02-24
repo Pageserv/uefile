@@ -74,6 +74,8 @@
   UefiLessonsPkg/AddNewLanguage/AddNewLanguage.inf
   UefiLessonsPkg/HIISimpleForm/HIISimpleForm.inf
   UefiLessonsPkg/HIIStaticForm/HIIStaticForm.inf
+  UefiLessonsPkg/HIIStaticFormDriver/HIIStaticFormDriver.inf
+  UefiLessonsPkg/DisplayHIIByGuid/DisplayHIIByGuid.inf
 
 [PcdsFixedAtBuild]
   gUefiLessonsPkgTokenSpaceGuid.PcdMyVar32_2|44
