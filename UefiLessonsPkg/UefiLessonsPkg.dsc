@@ -76,6 +76,7 @@
   UefiLessonsPkg/HIIStaticForm/HIIStaticForm.inf
   UefiLessonsPkg/HIIStaticFormDriver/HIIStaticFormDriver.inf
   UefiLessonsPkg/DisplayHIIByGuid/DisplayHIIByGuid.inf
+  UefiLessonsPkg/SetVariableExample/SetVariableExample.inf
 
 [PcdsFixedAtBuild]
   gUefiLessonsPkgTokenSpaceGuid.PcdMyVar32_2|44
