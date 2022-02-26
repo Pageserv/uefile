@@ -78,6 +78,7 @@
   UefiLessonsPkg/DisplayHIIByGuid/DisplayHIIByGuid.inf
   UefiLessonsPkg/SetVariableExample/SetVariableExample.inf
   UefiLessonsPkg/UpdateDmpstoreDump/UpdateDmpstoreDump.inf
+  UefiLessonsPkg/DevicePath/DevicePath.inf
 
 [PcdsFixedAtBuild]
   gUefiLessonsPkgTokenSpaceGuid.PcdMyVar32_2|44
